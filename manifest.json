@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "kind": "zhice-rt-base",
+ "base_format": 5,
+ "app_min": "5.1.0",
+ "version": "5.1.0",
+ "as_of": "2026-12-28",
+ "built_at": "2026-12-28 23:14:22",
+ "total_bytes": 17777610,
+ "documents": {
+  "nE": 2959,
+  "nA": 5054
+ },
+ "files": {
+  "base.json": {
+   "size": 152244,
+   "sha256": "c303d2f63211684a435dbed76307018933f0d6931528a002526f63eced02c216"
+  },
+  "base.bin": {
+   "size": 14757316,
+   "sha256": "98278015692f57637e0ae21418542f5826603caeb8b7a489797c1096f3f1ab2d"
+  },
+  "models.json": {
+   "size": 2868050,
+   "sha256": "adcb333e93f01e9ffbd2528e5015e2e12556ef5151127286af726dc2b8918550"
+  }
+ },
+ "notes": "智策AI量化实时数据库基准包：截至 2026-12-28 收盘的全市场价量窗口、复权系数与双周期 LightGBM 模型（2959 只候选 / 5054 只全市场）。"
+}
